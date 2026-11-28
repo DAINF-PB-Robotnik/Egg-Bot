@@ -133,3 +133,11 @@ O workflow de CI executa instalação reproduzível, testes de dados e navegador
 O projeto usa os trabalhos [EggDuino de plex3r](https://github.com/plex3r/EggDuino) e [EggBot de Evil Mad Scientist](https://github.com/evil-mad/EggBot), além das bibliotecas distribuídas com seus fontes. Os avisos de autoria e licença originais foram preservados. Consulte [THIRD_PARTY.md](THIRD_PARTY.md) para localizar essas informações.
 
 Referências de montagem: [vídeo](https://www.youtube.com/watch?v=F3q-DkTBnXs) e [modelo mecânico](https://www.thingiverse.com/thing:3431363).
+
+**Robotnik - DAINF-PB**  
+Departamento Acadêmico de Informática - UTFPR, Campus Pato Branco.
+
+Orientador: Vinicius Pegorini
+- Aluno: Guilherme Rodrigues dos Santos
+- Aluno: Laura Armiliato Sangalli
+- Aluno: Lucas Tarcísio Morais PIes
