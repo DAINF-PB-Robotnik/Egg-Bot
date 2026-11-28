@@ -7,7 +7,7 @@ Desenhe no navegador, visualize o traço na superfície de um ovo e prepare um t
 ![Python](https://img.shields.io/badge/Python-Plotter-3776AB?style=for-the-badge)
 ![Web](https://img.shields.io/badge/Web-Interface-61DAFB?style=for-the-badge)
 
-[![EggBot](docs/capa.jpeg)](docs/capa.jpeg)
+[![EggBot](Eggplotter.png)](Eggplotter.png)
 
 ## Sobre o projeto
 
